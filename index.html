@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script src="scripts/buttons.js" defer></script>
+    <link rel="stylesheet" href="style/animations.css">
+</head>
+<body>
+    <!-- navbar -->
+
+    <div class="w-full h-30 bg-gray-300 flex justify-between items-center px-7">
+        <div id="logo-navbar" class="text-[40px] font-bold flex items-center">
+            <div class="w-25"><img src="images/nye-bill-nye.gif"></div>
+            <div class="ml-8">NICOLAS<br>SZCZEPANEK</div>
+        </div>
+        <div id="list-of-pages" class="bg-red-300 w-fit flex-wrap justify-center text-4xl flex gap-12">
+            <div><a href="index.html">Home</a></div>
+            <div>Experience</a></div>
+            <div><a>Contact</a></div>
+        </div>
+    </div>
+
+    <!-- page below navbar -->
+    <div class="w-full bg-yellow-500 mt-10 flex justify-around">
+
+        <!-- left side -->
+        <div id="left-side" class="w-[45%] h-fit bg-red-300 text-[40px] flex flex-col gap-2">
+            Hello world!
+            <div class="text-7xl font-bold">>NICOLAS SZCZEPANEK</div>
+            <div class="underline">2nd Year Software Developer Student<br></div>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt
+        
+            <!-- icons -->
+            <div class="flex bg-yellow-300 mt-30 gap-15">
+                
+                <div class="bg-green-300 w-40 flex flex-col justify-center">
+                    <div id="program_icon" class="bg-red-300 relative" onmouseenter="appear_sign('appear', fullstack)" onmouseleave="appear_sign('disappear', fullstack)">
+                        <img class="w-40 h-40" src="images/gifs/program.gif">
+
+                        <div id="full-stack" class="flex absolute opacity-1 sign mt-3 flex flex-col items-center">
+                            <div class="pointer flex">
+                                <div class="border-solid border-[#479C9C] border-b-30 border-x-transparent border-x-20 border-t-0"></div>
+                            </div>
+                            <div class="sign w-40 bg-[#479C9C] rounded-xl text-center">Full-Stack Coder</div>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="bg-green-300 w-40 flex flex-col justify-center">
+                    <div id="program_icon" class="bg-red-300 relative" onmouseenter="appear_sign('appear', a)" onmouseleave="appear_sign('disappear', a)">
+                        <img class="w-40 h-40" src="images/gifs/teamwork.gif">
+
+                        <div id="" class="flex absolute sign mt-3 flex flex-col items-center">
+                            <div class="pointer flex">
+                                <div class="border-solid border-[#BCD42A] border-b-30 border-x-transparent border-x-20 border-t-0"></div>
+                            </div>
+                            <div class="sign w-40 bg-[#BCD42A] rounded-xl text-center">Clients & Teams</div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                
+
+            </div>
+        </div>
+
+        <div id="right-side" class="w-[28%] bg-red-300 text-[40px] flex flex-col gap-2">
+            <img src="images/Group 6.jpg">
+        </div>
+
+    </div>
+</body>
+</html>
